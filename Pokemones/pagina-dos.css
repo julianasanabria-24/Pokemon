@@ -1,0 +1,82 @@
+ body{
+            background-color:rgb(255, 233, 204);
+            margin:30px;
+        }
+        h1{
+            background-color: rgb(255, 129, 26);
+            color:aliceblue;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 12px;
+            text-align: center;
+        }
+
+        a{ 
+            text-decoration: none;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color:black;
+            background-color: white;
+            padding:10px;
+        }
+
+
+        #link1:hover {
+            background-color:rgb(96, 100, 100);
+            color: white;
+        }
+        #link2:hover {
+            background-color: rgb(255, 129, 26);
+            color: white;
+        }
+        #link3:hover {
+            background-color: rgb(255, 16, 203);
+            color: white;
+        }
+        
+        h2{
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color:rgb(163, 83, 17);
+            display: inline-block;
+            margin-top: 15px; 
+            font-size: 1.6em; 
+        }
+       
+        p{
+            font-family: Arial, Helvetica, sans-serif;
+            padding-right:30px;
+            margin-top: 0%;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 4%;
+            text-align: center;
+        }
+        nav ul li {
+            display: inline-block;
+            margin: 0 15px;
+        }
+
+        .container {
+            background-color: white;
+            padding: 20px;
+            margin: 20px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            max-width: 1315px;
+            margin-top: 4%;
+        }
+
+        .container img {
+            max-width: 350px;
+            height: auto;
+            margin-right: 90px;
+        }
+
+        .texto {
+            width: 60%;
+            text-align:justify;
+        }
+ 
